@@ -1154,6 +1154,12 @@ h6 {
         width: 100%;
     }
 
+    .companycontent {
+        height: auto;
+        flex: none;
+        padding-bottom: 180px;
+    }
+
     .companycard {
         height: auto;
     }
@@ -1179,7 +1185,7 @@ h6 {
 
     .maincontent {
         width: 100%;
-        padding-bottom: 100px;
+        padding-bottom: 180px;
     }
 
     .container {
@@ -1200,10 +1206,11 @@ h6 {
         font-family: poppins;
         overflow-y: auto;
         overflow-x: hidden;
-        padding-bottom: 100px;
+        padding-bottom: 180px;
     }
 
     #grid {
+        padding: 0;
         flex-shrink: 0;
         gap: 30px;
     }
@@ -1247,7 +1254,7 @@ h6 {
     }
 
     .uppgrades-grid {
-        padding-bottom: 120px;
+        padding-bottom: 180px;
     }
 
     .popup {
@@ -1288,7 +1295,7 @@ h6 {
 
     .settingscontent {
         padding: 20px;
-        padding-bottom: 150px;
+        padding-bottom: 180px;
     }
 
     .middletext {
